@@ -1,0 +1,87 @@
+2026-03-13T10:51:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T10:51:07+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\3be56b99-b232-4ba2-ada8-f870e4877f31\circuit_348.py
+2026-03-13T10:51:15+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\3be56b99-b232-4ba2-ada8-f870e4877f31\circuit_348.py
+2026-03-13T10:51:15+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T10:54:46+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T10:54:47+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\1eaabec8-e9a1-4e8f-b783-82727b8cf140\circuit_348.py
+2026-03-13T10:54:51+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\1eaabec8-e9a1-4e8f-b783-82727b8cf140\circuit_348.py
+2026-03-13T10:54:51+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T11:06:42+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T11:06:43+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\aedbe71f-0ef8-4e24-a55f-09c0cba31b1c\circuit_348.py
+2026-03-13T11:06:43+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\aedbe71f-0ef8-4e24-a55f-09c0cba31b1c\circuit_348.py Ошибка: name 'my_array' is not defined
+2026-03-13T11:06:43+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'my_array' is not defined"]
+2026-03-13T11:06:47+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T11:06:55+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T11:06:56+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\4e9f4812-8681-48f0-a43c-be828a7b60dd\circuit_348.py
+2026-03-13T11:07:08+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\4e9f4812-8681-48f0-a43c-be828a7b60dd\circuit_348.py
+2026-03-13T11:07:09+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T11:11:39+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T11:11:40+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\27850c13-e553-48fa-b709-44816a7656c1\circuit_348.py
+2026-03-13T11:11:45+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\27850c13-e553-48fa-b709-44816a7656c1\circuit_348.py
+2026-03-13T11:11:45+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T11:27:17+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T11:27:18+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\01092255-abd0-4193-b3d0-0364e18e18a0\circuit_348.py
+2026-03-13T11:27:32+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\01092255-abd0-4193-b3d0-0364e18e18a0\circuit_348.py
+2026-03-13T11:27:33+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:29:50+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:29:51+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\87336826-a848-431d-a997-6718a58dcd7b\circuit_348.py
+2026-03-13T12:30:04+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\87336826-a848-431d-a997-6718a58dcd7b\circuit_348.py
+2026-03-13T12:30:05+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:42:44+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:42:45+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\7ea44f54-1601-4818-bf75-8884497a19ae\circuit_348.py
+2026-03-13T12:42:50+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\7ea44f54-1601-4818-bf75-8884497a19ae\circuit_348.py
+2026-03-13T12:42:50+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:48:13+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:48:14+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\fccb1437-33c6-4e73-885b-c85ba4849a8a\circuit_348.py
+2026-03-13T12:48:16+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\fccb1437-33c6-4e73-885b-c85ba4849a8a\circuit_348.py
+2026-03-13T12:48:17+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:48:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:48:58+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\997ee465-b41b-4164-b842-b3255630ee4a\circuit_348.py
+2026-03-13T12:48:58+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\997ee465-b41b-4164-b842-b3255630ee4a\circuit_348.py Ошибка: name 'my_array' is not defined
+2026-03-13T12:48:58+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'my_array' is not defined"]
+2026-03-13T12:49:01+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:49:13+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:49:14+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\6bdb47d2-22d2-4f41-9e54-d8a2b3bd5d9f\circuit_348.py
+2026-03-13T12:49:20+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\6bdb47d2-22d2-4f41-9e54-d8a2b3bd5d9f\circuit_348.py
+2026-03-13T12:49:20+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:56:00+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T12:56:01+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\cd4bcab5-4b93-48df-8fab-640a5bdb0162\circuit_348.py
+2026-03-13T12:56:15+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\cd4bcab5-4b93-48df-8fab-640a5bdb0162\circuit_348.py
+2026-03-13T12:56:15+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:04:37+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:04:38+0300 Окно выполнения: Процесс 1: ERROR:  ["stderr:","  File \"C:\\Users\\4aik\\Documents\\ПКС\\3_curse\\6_sem\\PR3\\PR3-TR\\resource\\9dc117dc-93b7-431d-84b0-817e7bae8afc\\circuit_348.py\", line 395\r\n    add_to_dict.add_to_dict(,teacher,1,block_text=\"Добавить элемент в словарь\",window_log=True, current_language=\"ru\")\r\n                            ^\r\nSyntaxError: invalid syntax\r\n"]
+2026-03-13T13:04:42+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:04:55+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:04:56+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\262ad2ab-4f80-4600-b762-ac0fd3fcb229\circuit_348.py
+2026-03-13T13:04:56+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\262ad2ab-4f80-4600-b762-ac0fd3fcb229\circuit_348.py Ошибка: unhashable type: 'dict'
+2026-03-13T13:04:56+0300 Окно выполнения: Процесс 1: ERROR:  ["unhashable type: 'dict'"]
+2026-03-13T13:04:59+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:09:17+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:09:18+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\27a66636-f7cb-4bce-99b8-f6b2bc0467e9\circuit_348.py
+2026-03-13T13:09:18+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\27a66636-f7cb-4bce-99b8-f6b2bc0467e9\circuit_348.py Ошибка: unhashable type: 'dict'
+2026-03-13T13:09:18+0300 Окно выполнения: Процесс 1: ERROR:  ["unhashable type: 'dict'"]
+2026-03-13T13:09:21+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:10:43+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:10:44+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\3a30c528-fef3-46fe-b3e1-dc694fea1345\circuit_348.py
+2026-03-13T13:10:50+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\3a30c528-fef3-46fe-b3e1-dc694fea1345\circuit_348.py
+2026-03-13T13:10:50+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:11:17+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:11:18+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\44f76529-1722-409e-8c19-cf13446ab49b\circuit_348.py
+2026-03-13T13:11:26+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\44f76529-1722-409e-8c19-cf13446ab49b\circuit_348.py
+2026-03-13T13:11:27+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:11:45+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:11:46+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\e523a1be-8ba9-47e8-9317-fd1a0a8be4bc\circuit_348.py
+2026-03-13T13:12:02+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\e523a1be-8ba9-47e8-9317-fd1a0a8be4bc\circuit_348.py
+2026-03-13T13:12:02+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:31:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:31:27+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\f323f221-bd22-463e-b98c-b18ce62ccb56\circuit_348.py
+2026-03-13T13:33:16+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\f323f221-bd22-463e-b98c-b18ce62ccb56\circuit_348.py
+2026-03-13T13:33:16+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:34:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:34:06+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\f0f1b6b2-e966-4909-baa7-128c18cc6e1a\circuit_348.py
+2026-03-13T13:34:25+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\f0f1b6b2-e966-4909-baa7-128c18cc6e1a\circuit_348.py
+2026-03-13T13:34:26+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:34:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json
+2026-03-13T13:34:58+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\641d1059-e2ca-471b-9311-fdab62f240ef\circuit_348.py
+2026-03-13T13:35:10+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\resource\641d1059-e2ca-471b-9311-fdab62f240ef\circuit_348.py
+2026-03-13T13:35:10+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR3\PR3-TR\process\Процесс 1.json

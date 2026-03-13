@@ -1,0 +1,105 @@
+{
+    "courses": [
+        {
+            "name": "Python для начинающих",
+            "teachers": [
+                {"name": "Иван Петров", "email": "i.petrov@school.ru"},
+                {"name": "Мария Смирнова", "email": "m.smirnova@school.ru"}
+            ],
+            "students": [
+                {"name": "Алексей Иванов", "email": "a.ivanov@mail.ru", "grades": [85, 92, 78, 95]},
+                {"name": "Елена Козлова", "email": "e.kozlova@mail.ru", "grades": [75, 88, 92, 80, 85]},
+                {"name": "Дмитрий Соколов", "email": "d.sokolov@mail.ru", "grades": [90, 85, 88, 92]},
+                {"name": "Анна Морозова", "email": "a.morozova@mail.ru", "grades": [78, 82, 95, 88, 90]},
+                {"name": "Сергей Волков", "email": "s.volkov@mail.ru", "grades": [92, 88, 85, 90]},
+                {"name": "Ольга Новикова", "email": "o.novikova@mail.ru", "grades": [85, 90, 88, 92, 95]},
+                {"name": "Павел Федоров", "email": "p.fedorov@mail.ru", "grades": [75, 80, 85, 78]},
+                {"name": "Наталья Михайлова", "email": "n.mihailova@mail.ru", "grades": [95, 92, 98, 90]},
+                {"name": "Артем Кузнецов", "email": "a.kuznetsov@mail.ru", "grades": [82, 88, 85, 90, 92]},
+                {"name": "Юлия Васильева", "email": "j.vasilieva@mail.ru", "grades": [88, 92, 85, 90]}
+            ]
+        },
+        {
+            "name": "Веб-разработка с нуля",
+            "teachers": [
+                {"name": "Алексей Смирнов", "email": "a.smirnov@school.ru"},
+                {"name": "Мария Смирнова", "email": "m.smirnova@school.ru"}
+            ],
+            "students": [
+                {"name": "Михаил Попов", "email": "m.popov@mail.ru", "grades": [75, 80, 85, 82]},
+                {"name": "Татьяна Лебедева", "email": "t.lebedeva@mail.ru", "grades": [90, 95, 88, 92, 94]},
+                {"name": "Алексей Иванов", "email": "a.ivanov@mail.ru", "grades": [88, 90, 85, 92]},
+                {"name": "Андрей Козлов", "email": "a.kozlov@mail.ru", "grades": [42, 78, 34, 53, 45]},
+                {"name": "Елена Козлова", "email": "e.kozlova@mail.ru", "grades": [85, 88, 90, 86, 92]},
+                {"name": "Денис Морозов", "email": "d.morozov@mail.ru", "grades": [92, 95, 90, 88]},
+                {"name": "Анна Морозова", "email": "a.morozova@mail.ru", "grades": [85, 88, 90, 92, 87]},
+                {"name": "Илья Соколов", "email": "i.sokolov@mail.ru", "grades": [78, 82, 85, 80, 88]},
+                {"name": "Ольга Новикова", "email": "o.novikova@mail.ru", "grades": [92, 95, 90, 94, 88]},
+                {"name": "Владимир Петров", "email": "v.petrov@mail.ru", "grades": [85, 82, 88, 90]},
+                {"name": "Наталья Михайлова", "email": "n.mihailova@mail.ru", "grades": [94, 96, 92, 98, 95]},
+                {"name": "Константин Смирнов", "email": "k.smirnov@mail.ru", "grades": [75, 80, 78, 82]}
+            ]
+        },
+        {
+            "name": "Data Science и машинное обучение",
+            "teachers": [
+                {"name": "Дмитрий Волков", "email": "d.volkov@school.ru"},
+                {"name": "Анна Соколова", "email": "a.sokolova@school.ru"}
+            ],
+            "students": [
+                {"name": "Сергей Волков", "email": "s.volkov@mail.ru", "grades": [90, 88, 92, 95]},
+                {"name": "Екатерина Белова", "email": "e.belova@mail.ru", "grades": [95, 92, 98, 96, 94]},
+                {"name": "Дмитрий Соколов", "email": "d.sokolov@mail.ru", "grades": [88, 92, 90, 95, 91]},
+                {"name": "Александра Романова", "email": "a.romanova@mail.ru", "grades": [92, 95, 90, 94]},
+                {"name": "Павел Федоров", "email": "p.fedorov@mail.ru", "grades": [82, 85, 88, 90, 84]},
+                {"name": "Михаил Попов", "email": "m.popov@mail.ru", "grades": [18, 32, 45, 56]},
+                {"name": "Артем Кузнецов", "email": "a.kuznetsov@mail.ru", "grades": [88, 92, 95, 90, 93]},
+                {"name": "Юлия Васильева", "email": "j.vasilieva@mail.ru", "grades": [90, 88, 92, 95, 91]},
+                {"name": "Денис Морозов", "email": "d.morozov@mail.ru", "grades": [94, 96, 92, 98]},
+                {"name": "Татьяна Лебедева", "email": "t.lebedeva@mail.ru", "grades": [92, 95, 90, 94, 96]},
+                {"name": "Владимир Петров", "email": "v.petrov@mail.ru", "grades": [85, 88, 90, 87, 92]},
+                {"name": "Константин Смирнов", "email": "k.smirnov@mail.ru", "grades": [80, 82, 85, 88]}
+            ]
+        },
+        {
+            "name": "JavaScript для продвинутых",
+            "teachers": [
+                {"name": "Сергей Морозов", "email": "s.morozov@school.ru"},
+                {"name": "Анна Соколова", "email": "a.sokolova@school.ru"}
+            ],
+            "students": [
+                {"name": "Андрей Козлов", "email": "a.kozlov@mail.ru", "grades": [85, 90, 88, 92, 87]},
+                {"name": "Марина Степанова", "email": "m.stepanova@mail.ru", "grades": [92, 95, 90, 94]},
+                {"name": "Алексей Иванов", "email": "a.ivanov@mail.ru", "grades": [90, 88, 92, 95, 91]},
+                {"name": "Елена Козлова", "email": "e.kozlova@mail.ru", "grades": [88, 92, 90, 85, 93]},
+                {"name": "Илья Соколов", "email": "i.sokolov@mail.ru", "grades": [80, 82, 78, 85]},
+                {"name": "Анна Морозова", "email": "a.morozova@mail.ru", "grades": [90, 92, 95, 88, 91]},
+                {"name": "Дмитрий Соколов", "email": "d.sokolov@mail.ru", "grades": [92, 90, 88, 94]},
+                {"name": "Ольга Новикова", "email": "o.novikova@mail.ru", "grades": [94, 96, 92, 95, 98]},
+                {"name": "Артем Кузнецов", "email": "a.kuznetsov@mail.ru", "grades": [88, 92, 90, 95]},
+                {"name": "Наталья Михайлова", "email": "n.mihailova@mail.ru", "grades": [96, 94, 98, 95, 97]},
+                {"name": "Юлия Васильева", "email": "j.vasilieva@mail.ru", "grades": [88, 92, 90, 86, 93]}
+            ]
+        },
+        {
+            "name": "Базы данных и SQL",
+            "teachers": [
+                {"name": "Николай Федоров", "email": "n.fedorov@school.ru"},
+                {"name": "Анна Соколова", "email": "a.sokolova@school.ru"}
+            ],
+            "students": [
+                {"name": "Павел Федоров", "email": "p.fedorov@mail.ru", "grades": [75, 80, 78, 82, 85]},
+                {"name": "Александра Романова", "email": "a.romanova@mail.ru", "grades": [92, 95, 90, 94]},
+                {"name": "Сергей Волков", "email": "s.volkov@mail.ru", "grades": [88, 90, 85, 92, 89]},
+                {"name": "Михаил Попов", "email": "m.popov@mail.ru", "grades": [80, 75, 82, 78, 85]},
+                {"name": "Екатерина Белова", "email": "e.belova@mail.ru", "grades": [95, 92, 96, 94, 98]},
+                {"name": "Андрей Козлов", "email": "a.kozlov@mail.ru", "grades": [82, 85, 88, 90, 84]},
+                {"name": "Денис Морозов", "email": "d.morozov@mail.ru", "grades": [90, 88, 92, 95]},
+                {"name": "Татьяна Лебедева", "email": "t.lebedeva@mail.ru", "grades": [92, 90, 95, 88, 93]},
+                {"name": "Владимир Петров", "email": "v.petrov@mail.ru", "grades": [85, 88, 82, 90, 87]},
+                {"name": "Константин Смирнов", "email": "k.smirnov@mail.ru", "grades": [78, 82, 80, 85, 83]},
+                {"name": "Илья Соколов", "email": "i.sokolov@mail.ru", "grades": [82, 85, 80, 88]}
+            ]
+        }
+    ]
+}
